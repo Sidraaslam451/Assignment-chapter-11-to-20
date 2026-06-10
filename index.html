@@ -1,12 +1,1129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ASSIGNMENT NO:02</title>
+    <title>Assignment No 02</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <span class="badge">Assignment No 02</span>
+        <h1>JavaScript <span class="accent">Logic</span> Showcase</h1>
+        <p class="subtitle">
+          Chapter 9–20 — Questions, Logic aur Live Output ek jagah
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- ═══════════════════════════════════════ -->
+      <!--           CHAPTER 9 TO 11              -->
+      <!-- ═══════════════════════════════════════ -->
+
+      <div class="chapter-heading">
+        <span class="chapter-label">Chapter 09 — 11</span>
+        <h2 class="chapter-title">Conditions &amp; If-Else</h2>
+      </div>
+
+      <!-- Q1 -->
+      <section class="card" id="q1">
+        <div class="card-label">Question 01</div>
+        <h3 class="card-title">City Name Check</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Ask user to enter city name. If city is Karachi, show a welcome
+            message.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (userInput.toLowerCase() === "karachi") {
+  print("Welcome to the city of lights");
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="text"
+              id="in-q1"
+              class="text-input"
+              placeholder="Enter your city name"
+            />
+            <button class="btn" onclick="runQ1()">Run</button>
+          </div>
+          <div class="output-box" id="out-q1"></div>
+        </div>
+      </section>
+
+      <!-- Q2 -->
+      <section class="card" id="q2">
+        <div class="card-label">Question 02</div>
+        <h3 class="card-title">Gender Greeting</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Ask user for gender and display an appropriate greeting.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (gender === "male")       → "Good Morning Sir"
+else if (gender === "female") → "Good Morning Ma'am"
+else                          → "Invalid input"</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="text"
+              id="in-q2"
+              class="text-input"
+              placeholder="Enter your gender (male / female)"
+            />
+            <button class="btn" onclick="runQ2()">Run</button>
+          </div>
+          <div class="output-box" id="out-q2"></div>
+        </div>
+      </section>
+
+      <!-- Q3 -->
+      <section class="card" id="q3">
+        <div class="card-label">Question 03</div>
+        <h3 class="card-title">Traffic Signal</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter a traffic light color and get the correct driving instruction.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (color === "red")    → "Must Stop"
+if (color === "yellow") → "Ready to move"
+if (color === "green")  → "Move now"</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="text"
+              id="in-q3"
+              class="text-input"
+              placeholder="Enter signal color (red / yellow / green)"
+            />
+            <button class="btn" onclick="runQ3()">Run</button>
+          </div>
+          <div class="output-box" id="out-q3"></div>
+        </div>
+      </section>
+
+      <!-- Q4 -->
+      <section class="card" id="q4">
+        <div class="card-label">Question 04</div>
+        <h3 class="card-title">Fuel Warning</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter remaining fuel in litres. If less than 0.25, show a refill
+            warning.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (fuel &lt; 0.25) {
+  print("Please refill the fuel in your car");
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q4"
+              class="text-input"
+              placeholder="Enter fuel in litres (e.g. 0.2)"
+            />
+            <button class="btn" onclick="runQ4()">Run</button>
+          </div>
+          <div class="output-box" id="out-q4"></div>
+        </div>
+      </section>
+
+      <!-- Q5 -->
+      <section class="card" id="q5">
+        <div class="card-label">Question 05</div>
+        <h3 class="card-title">Pre/Post Increment &amp; Comparisons</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Test pre-increment, post-increment, arithmetic equality and string
+            comparison using if conditions.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var a = 4; if (++a === 5)  → true  (pre-increment)
+var b = 82; if (b++ === 83) → false (post-increment)
+var c = 12; c++ → c becomes 13 → condition 2 true
+++c → c becomes 14 → condition 4 true
+totalCost === laborCost + materialCost → true
+if (true) → true
+if ("car" &lt; "cat") → true (string compare)</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box success" id="out-q5"></div>
+        </div>
+      </section>
+
+      <!-- Q6 -->
+      <section class="card" id="q6">
+        <div class="card-label">Question 06</div>
+        <h3 class="card-title">Marks Sheet &amp; Grade</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Total marks are 300. Enter obtained marks to get percentage, grade
+            and remarks.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+percentage = (obtained / 300) * 100
+>= 80 → A-one / Excellent
+>= 70 → A / Good
+>= 60 → B / You need to improve
+below → Fail / Sorry</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q6"
+              class="text-input"
+              placeholder="Enter obtained marks (out of 300)"
+            />
+            <button class="btn" onclick="runQ6()">Run</button>
+          </div>
+          <div class="output-box" id="out-q6"></div>
+        </div>
+      </section>
+
+      <!-- Q7 -->
+      <section class="card" id="q7">
+        <div class="card-label">Question 07</div>
+        <h3 class="card-title">Secret Number Guess</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Guess the secret number between 1 and 10. Secret number is 7.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+secretNumber = 7
+if (guess === 7)  → "Bingo! Correct answer"
+if (guess === 8)  → "Close enough"
+else              → "Sorry, Wrong guess"</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q7"
+              class="text-input"
+              placeholder="Guess a number (1-10)"
+            />
+            <button class="btn" onclick="runQ7()">Run</button>
+          </div>
+          <div class="output-box" id="out-q7"></div>
+        </div>
+      </section>
+
+      <!-- Q8 -->
+      <section class="card" id="q8">
+        <div class="card-label">Question 08</div>
+        <h3 class="card-title">Divisible by 3</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter a number to check if it is divisible by 3.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (number % 3 === 0) → "Divisible by 3"
+else                  → "Not divisible by 3"</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q8"
+              class="text-input"
+              placeholder="Enter a number"
+            />
+            <button class="btn" onclick="runQ8()">Run</button>
+          </div>
+          <div class="output-box" id="out-q8"></div>
+        </div>
+      </section>
+
+      <!-- Q9 -->
+      <section class="card" id="q9">
+        <div class="card-label">Question 09</div>
+        <h3 class="card-title">Even or Odd</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter a number to check whether it is even or odd.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (num % 2 === 0) → "Even"
+else               → "Odd"</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q9"
+              class="text-input"
+              placeholder="Enter a number"
+            />
+            <button class="btn" onclick="runQ9()">Run</button>
+          </div>
+          <div class="output-box" id="out-q9"></div>
+        </div>
+      </section>
+
+      <!-- Q10 -->
+      <section class="card" id="q10">
+        <div class="card-label">Question 10</div>
+        <h3 class="card-title">Temperature Check</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter temperature value and get a weather description.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+>= 40 → "Too hot outside!"
+> 30  → "Normal weather"
+> 20  → "Cool weather"
+> 10  → "Very cool weather"
+else  → "Invalid"</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q10"
+              class="text-input"
+              placeholder="Enter temperature (°C)"
+            />
+            <button class="btn" onclick="runQ10()">Run</button>
+          </div>
+          <div class="output-box" id="out-q10"></div>
+        </div>
+      </section>
+
+      <!-- Q11 -->
+      <section class="card" id="q11">
+        <div class="card-label">Question 11</div>
+        <h3 class="card-title">Simple Calculator</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter two numbers and an operator to perform a calculation.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+operators: +  -  *  /  %
+result = firstNumber [operator] secondNumber</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q11a"
+              class="text-input small"
+              placeholder="First number"
+            />
+            <input
+              type="text"
+              id="in-q11b"
+              class="text-input small"
+              placeholder="Operator (+ - * / %)"
+            />
+            <input
+              type="number"
+              id="in-q11c"
+              class="text-input small"
+              placeholder="Second number"
+            />
+            <button class="btn" onclick="runQ11()">Run</button>
+          </div>
+          <div class="output-box" id="out-q11"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!--           CHAPTER 12 TO 13             -->
+      <!-- ═══════════════════════════════════════ -->
+
+      <div class="chapter-heading">
+        <span class="chapter-label">Chapter 12 — 13</span>
+        <h2 class="chapter-title">Nested Conditions &amp; String Logic</h2>
+      </div>
+
+      <!-- Q12 -->
+      <section class="card" id="q12">
+        <div class="card-label">Question 01</div>
+        <h3 class="card-title">Character Type Check</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter a single character. Check if it is uppercase, lowercase, digit
+            or special character.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+A-Z → Uppercase letter
+a-z → Lowercase letter
+0-9 → Digit
+else → Special character</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="text"
+              id="in-q12"
+              class="text-input"
+              maxlength="1"
+              placeholder="Enter a single character"
+            />
+            <button class="btn" onclick="runQ12()">Run</button>
+          </div>
+          <div class="output-box" id="out-q12"></div>
+        </div>
+      </section>
+
+      <!-- Q13 -->
+      <section class="card" id="q13">
+        <div class="card-label">Question 02</div>
+        <h3 class="card-title">Greater Number</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter two integers and find which one is greater.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (num1 > num2) → num1 is greater
+if (num1 &lt; num2) → num2 is greater
+else             → Both are equal</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q13a"
+              class="text-input small"
+              placeholder="First number"
+            />
+            <input
+              type="number"
+              id="in-q13b"
+              class="text-input small"
+              placeholder="Second number"
+            />
+            <button class="btn" onclick="runQ13()">Run</button>
+          </div>
+          <div class="output-box" id="out-q13"></div>
+        </div>
+      </section>
+
+      <!-- Q14 -->
+      <section class="card" id="q14">
+        <div class="card-label">Question 03</div>
+        <h3 class="card-title">Positive, Negative or Zero</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter a number to check if it is positive, negative or zero.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (number > 0) → Positive
+if (number &lt; 0) → Negative
+else            → Zero</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q14"
+              class="text-input"
+              placeholder="Enter a number"
+            />
+            <button class="btn" onclick="runQ14()">Run</button>
+          </div>
+          <div class="output-box" id="out-q14"></div>
+        </div>
+      </section>
+
+      <!-- Q15 -->
+      <section class="card" id="q15">
+        <div class="card-label">Question 04</div>
+        <h3 class="card-title">Vowel or Consonant</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter a single character and check if it is a vowel or consonant.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (char === a/e/i/o/u) → Vowel
+else                    → Consonant</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="text"
+              id="in-q15"
+              class="text-input"
+              maxlength="1"
+              placeholder="Enter a character"
+            />
+            <button class="btn" onclick="runQ15()">Run</button>
+          </div>
+          <div class="output-box" id="out-q15"></div>
+        </div>
+      </section>
+
+      <!-- Q16 -->
+      <section class="card" id="q16">
+        <div class="card-label">Question 05</div>
+        <h3 class="card-title">Password Checker</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter the password. Correct password is:
+            <code class="inline-code">Sidra123</code>
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+if (!input)           → "Please enter password"
+if (input === stored) → "Correct password"
+else                  → "Incorrect password"</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="password"
+              id="in-q16"
+              class="text-input"
+              placeholder="Enter password"
+            />
+            <button class="btn" onclick="runQ16()">Run</button>
+          </div>
+          <div class="output-box" id="out-q16"></div>
+        </div>
+      </section>
+
+      <!-- Q17 -->
+      <section class="card" id="q17">
+        <div class="card-label">Question 07</div>
+        <h3 class="card-title">Time-based Greeting</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter time in 24-hour format (e.g. 1900 for 7:00 PM) and get a
+            greeting.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+0 - 1159    → Good Morning
+1200 - 1659 → Good Afternoon
+1700 - 2059 → Good Evening
+2100 - 2359 → Good Night</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q17"
+              class="text-input"
+              placeholder="Enter time e.g. 1900"
+            />
+            <button class="btn" onclick="runQ17()">Run</button>
+          </div>
+          <div class="output-box" id="out-q17"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!--           CHAPTER 14 TO 16             -->
+      <!-- ═══════════════════════════════════════ -->
+
+      <div class="chapter-heading">
+        <span class="chapter-label">Chapter 14 — 16</span>
+        <h2 class="chapter-title">Arrays</h2>
+      </div>
+
+      <!-- Q18 -->
+      <section class="card" id="q18">
+        <div class="card-label">Question 03</div>
+        <h3 class="card-title">Strings Array</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Create an array of food group strings and display it.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var stringsArray = ["vegetables","fruits","proteins",
+"fibers","vitamins","carbohydrates","fats","minerals"];</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q18"></div>
+        </div>
+      </section>
+
+      <!-- Q19 -->
+      <section class="card" id="q19">
+        <div class="card-label">Question 04</div>
+        <h3 class="card-title">Numbers Array</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">Create and display a numbers array.</p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var numbersArray = [123, 456, 789, 987, 654, 321];</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q19"></div>
+        </div>
+      </section>
+
+      <!-- Q20 -->
+      <section class="card" id="q20">
+        <div class="card-label">Question 05</div>
+        <h3 class="card-title">Boolean Array</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">Create and display a boolean array.</p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var booleanArray = [true, false, false, true, false, true];</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q20"></div>
+        </div>
+      </section>
+
+      <!-- Q21 -->
+      <section class="card" id="q21">
+        <div class="card-label">Question 07</div>
+        <h3 class="card-title">Qualifications List</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Display an array of education qualifications using a for loop.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var edu = ["SSC","HSC","BSC","BS","BCOM","MS","M.Phil","PhD"];
+for (var i = 0; i &lt; edu.length; i++) {
+  print(i+1 + ") " + edu[i]);
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box success" id="out-q21"></div>
+        </div>
+      </section>
+
+      <!-- Q22 -->
+      <section class="card" id="q22">
+        <div class="card-label">Question 09</div>
+        <h3 class="card-title">Colors Array — Add, Remove, Splice</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Perform multiple array operations: add to start/end, remove from
+            start/end, splice at index.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+unshift() → add at start
+push()    → add at end
+shift()   → remove from start
+pop()     → remove from end
+splice()  → add/remove at index</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box" id="out-q22"></div>
+        </div>
+      </section>
+
+      <!-- Q23 -->
+      <section class="card" id="q23">
+        <div class="card-label">Question 10</div>
+        <h3 class="card-title">Sort Scores</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Sort a scores array in ascending order using sort().
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+scores.sort(function(a, b) { return a - b; });</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q23"></div>
+        </div>
+      </section>
+
+      <!-- Q24 -->
+      <section class="card" id="q24">
+        <div class="card-label">Question 11</div>
+        <h3 class="card-title">Cities Slice</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Slice a portion of cities array using slice().
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">var selCities = cities.slice(1, 2);</pre>
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q24"></div>
+        </div>
+      </section>
+
+      <!-- Q25 -->
+      <section class="card" id="q25">
+        <div class="card-label">Question 12</div>
+        <h3 class="card-title">Array to String (join)</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">Convert an array to a string using join().</p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+arr.join(", ") → comma separated
+arr.join(" ")  → space separated (sentence)</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q25"></div>
+        </div>
+      </section>
+
+      <!-- Q26 -->
+      <section class="card" id="q26">
+        <div class="card-label">Question 13 &amp; 14</div>
+        <h3 class="card-title">FIFO &amp; LIFO Queue</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Demonstrate FIFO (shift) and LIFO (pop) order on a devices array.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+FIFO → shift() removes from front
+LIFO → pop()   removes from back</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box" id="out-q26"></div>
+        </div>
+      </section>
+
+      <!-- Q27 -->
+      <section class="card" id="q27">
+        <div class="card-label">Question 15</div>
+        <h3 class="card-title">Phone Manufacturers Dropdown</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Generate a dropdown select menu from a Phone Manufacturers array.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+for (var i = 0; i &lt; PhoneManufacturers.length; i++) {
+  // create option element dynamically
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box" id="out-q27"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!--           CHAPTER 17 TO 20             -->
+      <!-- ═══════════════════════════════════════ -->
+
+      <div class="chapter-heading">
+        <span class="chapter-label">Chapter 17 — 20</span>
+        <h2 class="chapter-title">Loops &amp; Multi-Dimensional Arrays</h2>
+      </div>
+
+      <!-- Q28 -->
+      <section class="card" id="q28">
+        <div class="card-label">Question 02</div>
+        <h3 class="card-title">Matrix Display</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Display a 3x4 matrix using a 2D array and for loop.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var matrix = [[0,1,2,3],[1,0,1,2],[2,1,0,1]];
+for (var i = 0; i &lt; matrix.length; i++) {
+  print(matrix[i].join(" "));
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q28"></div>
+        </div>
+      </section>
+
+      <!-- Q29 -->
+      <section class="card" id="q29">
+        <div class="card-label">Question 03</div>
+        <h3 class="card-title">Count 1 to 10</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">Print numbers 1 to 10 using a for loop.</p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+for (var i = 1; i &lt;= 10; i++) {
+  print(i);
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box success" id="out-q29"></div>
+        </div>
+      </section>
+
+      <!-- Q30 -->
+      <section class="card" id="q30">
+        <div class="card-label">Question 04</div>
+        <h3 class="card-title">Multiplication Table</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter a number and table length to generate a multiplication table.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+for (var i = 1; i &lt;= length; i++) {
+  print(num + " x " + i + " = " + num * i);
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="number"
+              id="in-q30a"
+              class="text-input small"
+              placeholder="Number"
+            />
+            <input
+              type="number"
+              id="in-q30b"
+              class="text-input small"
+              placeholder="Table length"
+            />
+            <button class="btn" onclick="runQ30()">Run</button>
+          </div>
+          <div class="output-box" id="out-q30"></div>
+        </div>
+      </section>
+
+      <!-- Q31 -->
+      <section class="card" id="q31">
+        <div class="card-label">Question 05</div>
+        <h3 class="card-title">Fruits List with Index</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Display each fruit with its array index using a for loop.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+for (var i = 0; i &lt; fruits.length; i++) {
+  print("Element at index " + i + " is " + fruits[i]);
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box success" id="out-q31"></div>
+        </div>
+      </section>
+
+      <!-- Q32 -->
+      <section class="card" id="q32">
+        <div class="card-label">Question 06</div>
+        <h3 class="card-title">Count 1 to 15 (Comma Separated)</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Print 1 to 15 separated by commas, no trailing comma after last
+            number.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+for (var i = 1; i &lt;= 15; i++) {
+  if (i &lt; 15) print(i + ", ");
+  else        print(i);
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q32"></div>
+        </div>
+      </section>
+
+      <!-- Q33 -->
+      <section class="card" id="q33">
+        <div class="card-label">Question 07</div>
+        <h3 class="card-title">Bakery Order Check</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Enter a bakery item. Check if it is available and show its index.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var menu = ["cake","apple pie","cookie","chips","patties"];
+if (menu.includes(item)) → available at index X
+else                     → not available</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Live Output</p>
+          <div class="input-row">
+            <input
+              type="text"
+              id="in-q33"
+              class="text-input"
+              placeholder="Enter item (e.g. cake)"
+            />
+            <button class="btn" onclick="runQ33()">Run</button>
+          </div>
+          <div class="output-box" id="out-q33"></div>
+        </div>
+      </section>
+
+      <!-- Q34 -->
+      <section class="card" id="q34">
+        <div class="card-label">Question 08</div>
+        <h3 class="card-title">Largest Number in Array</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Find the largest number from array [24, 53, 78, 91, 12] using a
+            loop.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var largest = A[0];
+for (var i = 1; i &lt; A.length; i++) {
+  if (A[i] > largest) largest = A[i];
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box success" id="out-q34"></div>
+        </div>
+      </section>
+
+      <!-- Q35 -->
+      <section class="card" id="q35">
+        <div class="card-label">Question 09</div>
+        <h3 class="card-title">Smallest Number in Array</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Find the smallest number from array [24, 53, 78, 91, 12] using a
+            loop.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+var smallest = A[0];
+for (var i = 1; i &lt; A.length; i++) {
+  if (A[i] &lt; smallest) smallest = A[i];
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box error" id="out-q35"></div>
+        </div>
+      </section>
+
+      <!-- Q36 -->
+      <section class="card" id="q36">
+        <div class="card-label">Question 10</div>
+        <h3 class="card-title">Multiples of 5 (1 to 100)</h3>
+        <div class="section">
+          <p class="section-heading">📝 Question</p>
+          <p class="section-text">
+            Print all multiples of 5 from 1 to 100 using a for loop.
+          </p>
+        </div>
+        <div class="section">
+          <p class="section-heading">⚙ Logic</p>
+          <pre class="code-block">
+for (var i = 1; i &lt;= 100; i++) {
+  if (i % 5 === 0) print(i);
+}</pre
+          >
+        </div>
+        <div class="section">
+          <p class="section-heading">▶ Output</p>
+          <div class="output-box info" id="out-q36"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Built with HTML &middot; CSS &middot; JavaScript &nbsp;|&nbsp;
+        Assignment No 02
+      </p>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
-
